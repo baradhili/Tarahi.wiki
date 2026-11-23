@@ -613,15 +613,15 @@ Required (undelivered) functional specification: Diagram-type content packs and 
 
 | Status | Risk | Domain | Category | Tags | Owner |
 | --- | --- | --- | --- | --- | --- |
-| draft | medium | — | — | TAG-DI | — |
+| draft | medium | — | — | TAG-DI | bret |
 
 ### Statement
 
-As a diagram consumer, when a .vsdx/.vstx/.vssx file embeds picture content in shapes or masters (ForeignData bitmaps and EMF/WMF metafiles), the renderer and PDF export reproduce that content — BMP re-encoded, EMF/WMF replayed as vector elements mapped onto the shape box — so authored pictures display and export instead of being dropped or rastered.
+The renderer and PDF export shall reproduce embedded picture content (ForeignData BMP, EMF and WMF) in shapes and masters — BMP re-encoded, EMF/WMF replayed as vector elements mapped onto the shape box — when a .vsdx/.vstx/.vssx file carries such content, ensuring authored pictures display and export instead of being dropped or rastered.
 
 ### Description
 
 Scope: picture ownership resolution (instance shape or master shape plus master part); BMP re-encoded to PNG; EMF (the GDI fallback of dual EMF+ files) and legacy WMF replayed as plain vector elements; content mapped onto the shape box with its transforms, also for pictures owned by masters. Out of scope: raster-op (SETROP2) subtleties, so some highlights and outlines may differ slightly. Evidence: corpus stencils carrying EMF glyphs; PR #331 (issue #318). Complements FS-002 (geometry, text, theme colors) for foreign-image content; proposed parent URS-1009, alternative URS-1062.
 
-**Trace:** satisfies URS-1009
+**Trace:** verified-by OQ-034 · satisfies URS-1009
 

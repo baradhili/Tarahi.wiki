@@ -789,7 +789,7 @@ Clean-room URS for Microsoft Visio 2016: Online help. [Migrated 2026-10-26 from 
 
 | Status | Risk | Domain | Category | Tags | Owner |
 | --- | --- | --- | --- | --- | --- |
-| draft | low | SHELL | Application Shell | TAG-DI | — |
+| draft | low | SHELL | Application Shell | TAG-DI | bret |
 
 ### Statement
 
@@ -804,6 +804,10 @@ ConceptDraw DIAGRAM ships a presentation mode that shows multipage documents as 
 ```text
 Given a multi-page document, When the author starts presentation mode, Then pages display full-screen one at a time in page order, next/previous and hyperlink jumps work by keyboard and mouse, and Esc returns to the editing shell with the document unchanged.
 ```
+
+### Description
+
+A presentation mode shows diagram pages full-screen for review and presentation.
 
 ### URS-1033 — Accessibility support
 
@@ -1483,7 +1487,7 @@ Clean-room URS for Microsoft Visio 2016: Zoom controls. [Migrated 2026-10-26 fro
 
 | Status | Risk | Domain | Category | Tags | Owner |
 | --- | --- | --- | --- | --- | --- |
-| draft | medium | CANVAS | Canvas and Layout | TAG-DI | — |
+| draft | medium | CANVAS | Canvas and Layout | TAG-DI | bret |
 
 ### Statement
 
@@ -1498,6 +1502,10 @@ SmartDraw's automatic-formatting engine is its core differentiator, draw.io ship
 ```text
 Given a connected selection or a whole page, When the author applies an automatic layout mode, Then shapes are repositioned and connectors rerouted per the chosen arrangement (tree direction or flow direction), the operation completes as a single undo step, and locked shapes and glue constraints are honored or reported rather than silently broken.
 ```
+
+### Description
+
+Users can arrange connected diagrams automatically (tree/flow layouts).
 
 ### URS-1127 — Multi-page navigation aids
 
@@ -1981,7 +1989,7 @@ Clean-room URS for Microsoft Visio 2016: Auto Align & Space. [Migrated 2026-10-2
 
 | Status | Risk | Domain | Category | Tags | Owner |
 | --- | --- | --- | --- | --- | --- |
-| draft | medium | EDITING | Shape Manipulation | TAG-DI | — |
+| draft | medium | EDITING | Shape Manipulation | TAG-DI | bret |
 
 ### Statement
 
@@ -1997,11 +2005,15 @@ Visio 2013+ provides Change Shape on the Home tab for exactly this revision flow
 Given a connected shape carrying text, shape data and local formatting, When the author applies Change Shape with a chosen master, Then the master and geometry switch while text, data, connections and size persist, connection points remap by name where possible, and the operation is a single undo step.
 ```
 
+### Description
+
+Users can swap a shape's master (Change Shape) while preserving its content, formatting and connections.
+
 ### URS-1225 — Freeform geometry drawing tool
 
 | Status | Risk | Domain | Category | Tags | Owner |
 | --- | --- | --- | --- | --- | --- |
-| draft | medium | EDITING | Shape Manipulation | TAG-DI | — |
+| draft | medium | EDITING | Shape Manipulation | TAG-DI | bret |
 
 ### Statement
 
@@ -2016,6 +2028,10 @@ Visio's Freeform tool and draw.io's freehand sketching both provide in-app custo
 ```text
 Given a blank page, When the author draws with the freeform tool, Then strokes convert to editable geometry rows (LineTo/ArcTo/spline as drawn) on a new shape, the resulting geometry is editable like any other, and it saves and round-trips in the VSDX package.
 ```
+
+### Description
+
+Users can draw freeform geometry (lines, curves, closed outlines) with a dedicated tool.
 
 ### URS-1012 — Picture insertion
 
@@ -2049,7 +2065,7 @@ Clean-room URS for Microsoft Visio 2016: Picture insertion. [Migrated 2026-10-26
 
 | Status | Risk | Domain | Category | Tags | Owner |
 | --- | --- | --- | --- | --- | --- |
-| draft | medium | EDITING | Diagram Structure | TAG-DI | — |
+| draft | medium | EDITING | Diagram Structure | TAG-DI | bret |
 
 ### Statement
 
@@ -2064,6 +2080,10 @@ OmniGraffle Pro lists tables among its professional features, draw.io provides t
 ```text
 Given a page, When the author inserts a table shape and types into cells, Then rows and columns resize to content, cells hold text and formatting individually, adjacent cells can merge, the table is selectable and groupable like other shapes, and it serializes losslessly in the VSDX package so it round-trips and renders outside DiagramCraft.
 ```
+
+### Description
+
+Documents can contain native table shapes with rows and columns of cells.
 
 ## Domain CORE
 
@@ -3279,7 +3299,7 @@ Clean-room URS for Microsoft Visio 2016: Find and Replace. [Migrated 2026-10-26 
 
 | Status | Risk | Domain | Category | Tags | Owner |
 | --- | --- | --- | --- | --- | --- |
-| draft | low | TEXT | Text | TAG-DI | — |
+| draft | low | TEXT | Text | TAG-DI | bret |
 
 ### Statement
 
@@ -3294,6 +3314,10 @@ ConceptDraw DIAGRAM advertises LaTeX support for formatted equations and draw.io
 ```text
 Given a shape whose text contains a LaTeX fragment in the supported delimiter, When the page renders or exports, Then the fragment typesets as an equation consistently across canvas, SVG and PDF output, and the fragment round-trips unchanged in the VSDX package.
 ```
+
+### Description
+
+Shape text can contain LaTeX notation that renders as typeset mathematics.
 
 ## Domain FORMAT
 
@@ -3405,7 +3429,7 @@ Then the shape renders the gradient and underlying shapes show through.
 
 ### Description
 
-Clean-room URS for Microsoft Visio 2016: Fill formatting. [Migrated 2026-10-26 from diagramcraft-old.veepack, legacy VeeTrace-ID URS-068; migrated as an individual item, not consolidated.]
+Fill formatting covers the Fill-section cells, including fill transparency: FillForegndTrans for solid fills and FillBkgndTrans for a pattern's background, honored by the renderer as alpha (paint at 100% transparency is dropped) and by PDF export through constant-alpha ExtGStates.
 
 **Trace:** satisfies FS-002
 
@@ -3433,7 +3457,7 @@ Then the line renders with all three properties.
 
 ### Description
 
-Clean-room URS for Microsoft Visio 2016: Line formatting. [Migrated 2026-10-26 from diagramcraft-old.veepack, legacy VeeTrace-ID URS-080; migrated as an individual item, not consolidated.]
+Line formatting covers the Line-section cells, including line transparency: LineColorTrans, honored by the renderer as stroke alpha — a fully transparent line hides its shaft and arrowheads, partial transparency fades them — and by PDF export through constant-alpha ExtGStates.
 
 **Trace:** satisfies FS-002
 
@@ -4143,7 +4167,7 @@ Clean-room URS for Microsoft Visio 2016: Save as XPS. [Migrated 2026-10-26 from 
 
 | Status | Risk | Domain | Category | Tags | Owner |
 | --- | --- | --- | --- | --- | --- |
-| draft | medium | DOCUMENTS | Documents and File Formats | TAG-IFACE | — |
+| draft | medium | DOCUMENTS | Documents and File Formats | TAG-IFACE | bret |
 
 ### Statement
 
@@ -4159,11 +4183,15 @@ draw.io positions competitor-format import (including mass Gliffy import for Con
 Given a draw.io .drawio/.xml (mxGraph), Gliffy, or Lucidchart file, When the author opens it for import, Then pages, shapes, text, connectors and layers map to a valid VSDX model that saves losslessly and renders, with unmapped constructs reported rather than silently dropped.
 ```
 
+### Description
+
+Users can import diagrams authored in competitor tools (draw.io, Gliffy, Lucidchart), converting their content into Tarahi documents.
+
 ### URS-1226 — Document version history and restore
 
 | Status | Risk | Domain | Category | Tags | Owner |
 | --- | --- | --- | --- | --- | --- |
-| draft | low | DOCUMENTS | Documents and File Formats | TAG-DI | — |
+| draft | low | DOCUMENTS | Documents and File Formats | TAG-DI | bret |
 
 ### Statement
 
@@ -4178,6 +4206,10 @@ draw.io, Lucidchart, Creately and ProcessOn all ship revision history with resto
 ```text
 Given a document under edit, When the author saves or a configured interval elapses, Then a timestamped (optionally named) version snapshot is recorded, the version history lists snapshots for the open document, and restoring a snapshot reopens that exact state as a new undoable action without silently discarding the current file.
 ```
+
+### Description
+
+Users can review a document's version history and restore a prior version.
 
 ### URS-1002 — Shape search across stencils
 
@@ -5479,7 +5511,7 @@ Clean-room URS for Microsoft Visio 2016: Print setup and scaling. [Migrated 2026
 
 | Status | Risk | Domain | Category | Tags | Owner |
 | --- | --- | --- | --- | --- | --- |
-| draft | low | OUTPUT | Output and Printing | TAG-IFACE | — |
+| draft | low | OUTPUT | Output and Printing | TAG-IFACE | bret |
 
 ### Statement
 
@@ -5495,11 +5527,15 @@ draw.io's HTML export and viewer links deliver share-anywhere output with workin
 Given a saved multi-page document with shape and page hyperlinks, When the author exports to HTML, Then a single self-contained file presents all pages with navigation controls and clickable hyperlinks, with no network dependency and no diagram data stored server-side.
 ```
 
+### Description
+
+Users can export a diagram as an interactive HTML page that preserves structure and navigation.
+
 ### URS-1221 — PowerPoint (.pptx) export
 
 | Status | Risk | Domain | Category | Tags | Owner |
 | --- | --- | --- | --- | --- | --- |
-| draft | low | OUTPUT | Output and Printing | TAG-IFACE | — |
+| draft | low | OUTPUT | Output and Printing | TAG-IFACE | bret |
 
 ### Statement
 
@@ -5514,6 +5550,10 @@ ConceptDraw DIAGRAM lists PowerPoint among its export targets. The pack covers e
 ```text
 Given a multi-page document, When the author exports to .pptx, Then each page becomes one slide sized to the page setup containing the page rendered at the chosen resolution (vector where supported), and the file opens in PowerPoint and LibreOffice Impress.
 ```
+
+### Description
+
+Users can export diagram pages as PowerPoint (.pptx) slides.
 
 ## Domain SECURITY
 

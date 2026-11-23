@@ -51,6 +51,7 @@
   - [OQ-003 — OQ: Masters, stencils and shape placement](#oq-003--oq-masters-stencils-and-shape-placement)
   - [OQ-025 — OQ: Process structures: swimlanes, subprocess, callouts (pending delivery)](#oq-025--oq-process-structures-swimlanes-subprocess-callouts-pending-delivery)
   - [OQ-026 — OQ: Diagram-type content packs and layout engine (pending delivery)](#oq-026--oq-diagram-type-content-packs-and-layout-engine-pending-delivery)
+- [OQ-034 — OQ: Rendering of embedded picture content (BMP, EMF, WMF)](#oq-034--oq-rendering-of-embedded-picture-content-bmp-emf-wmf)
 
 ## Domain SHELL
 
@@ -771,4 +772,20 @@ Scenario: qualification of the delivered capability (verifies FS-026)
 ```
 
 **Trace:** verified-by FS-026
+
+### OQ-034 — OQ: Rendering of embedded picture content (BMP, EMF, WMF)
+
+| Status | Risk | Domain | Category | Tags | Owner |
+| --- | --- | --- | --- | --- | --- |
+| pending | medium | — | — | — | bret |
+
+### Description
+
+Operational qualification of FS-034: corpus stencils carrying EMF glyphs and BMP/WMF pictures render inside the shape box in SVG and PDF output. Evidence: PR #331 (issue #318).
+
+### Statement
+
+The OQ suite shall exercise embedded picture rendering (BMP re-encode; EMF/WMF replay as vector elements; instance and master ownership) when a package carrying ForeignData content is opened and exported, ensuring authored pictures display and export as authored.
+
+**Trace:** verified-by FS-034
 
