@@ -363,7 +363,7 @@ Then the contextual tab appears, and disappears again when the selection changes
 
 Clean-room URS for Microsoft Visio 2016: Ribbon command surface. [Migrated 2026-10-26 from diagramcraft-old.veepack, legacy VeeTrace-ID URS-039; migrated as an individual item, not consolidated.]
 
-**Trace:** satisfies FS-006 · verified-by PQ-001
+**Trace:** satisfies FS-035 · satisfies FS-006 · verified-by PQ-001
 
 ### URS-1040 — Quick Access Toolbar customization
 
@@ -1313,7 +1313,7 @@ Then only that page changes and rulers/grid reflect the new extents.
 
 Clean-room URS for Microsoft Visio 2016: Page size and orientation. [Migrated 2026-10-26 from diagramcraft-old.veepack, legacy VeeTrace-ID URS-122; migrated as an individual item, not consolidated.]
 
-**Trace:** satisfies FS-019
+**Trace:** satisfies FS-036 · satisfies FS-019
 
 ### URS-1124 — Drawing Explorer
 
@@ -1453,7 +1453,7 @@ Then all of them display the background content and edits to the background prop
 
 Clean-room URS for Microsoft Visio 2016: Background pages. [Migrated 2026-10-26 from diagramcraft-old.veepack, legacy VeeTrace-ID URS-158; migrated as an individual item, not consolidated.]
 
-**Trace:** satisfies FS-019
+**Trace:** satisfies FS-039 · satisfies FS-019
 
 ### URS-1170 — Zoom controls
 
@@ -1506,6 +1506,8 @@ Given a connected selection or a whole page, When the author applies an automati
 ### Description
 
 Users can arrange connected diagrams automatically (tree/flow layouts).
+
+**Trace:** satisfies FS-040
 
 ### URS-1127 — Multi-page navigation aids
 
@@ -2703,7 +2705,7 @@ Then the new shape is added and connected, and the connector stays glued and rer
 
 Clean-room URS for Microsoft Visio 2016: Smart connectors and AutoConnect. [Migrated 2026-10-26 from diagramcraft-old.veepack, legacy VeeTrace-ID URS-006; migrated as an individual item, not consolidated.]
 
-**Trace:** satisfies FS-014
+**Trace:** satisfies FS-014 · satisfies FS-040
 
 ### URS-1054 — Quick Shapes pinning
 
@@ -2927,7 +2929,7 @@ Then the later connector hops over the earlier with the configured jump size.
 
 Clean-room URS for Microsoft Visio 2016: Line jumps at crossings. [Migrated 2026-10-26 from diagramcraft-old.veepack, legacy VeeTrace-ID URS-126; migrated as an individual item, not consolidated.]
 
-**Trace:** satisfies FS-014
+**Trace:** satisfies FS-014 · satisfies FS-040
 
 ### URS-1138 — Line ends and arrowheads
 
@@ -3375,7 +3377,7 @@ Then all shapes adopt the coordinated formatting and later shape additions follo
 
 Clean-room URS for Microsoft Visio 2016: Themes and variants (new in 2016). [Migrated 2026-10-26 from diagramcraft-old.veepack, legacy VeeTrace-ID URS-010; migrated as an individual item, not consolidated.]
 
-**Trace:** satisfies FS-011
+**Trace:** satisfies FS-037 · satisfies FS-011 · satisfies FS-038
 
 ### URS-1056 — Theme exclusion per shape
 
@@ -3627,7 +3629,7 @@ Then all themed shapes adopt the new colors/fonts/effects immediately.
 
 Clean-room URS for Microsoft Visio 2016: Theme application. [Migrated 2026-10-26 from diagramcraft-old.veepack, legacy VeeTrace-ID URS-130; migrated as an individual item, not consolidated.]
 
-**Trace:** satisfies FS-011
+**Trace:** satisfies FS-037 · satisfies FS-011
 
 ### URS-1142 — Theme variants
 
@@ -3655,7 +3657,7 @@ Then the palette shifts across the diagram while keeping coordination.
 
 Clean-room URS for Microsoft Visio 2016: Theme variants. [Migrated 2026-10-26 from diagramcraft-old.veepack, legacy VeeTrace-ID URS-142; migrated as an individual item, not consolidated.]
 
-**Trace:** satisfies FS-020
+**Trace:** satisfies FS-020 · satisfies FS-038
 
 ### URS-1154 — Custom theme colors
 
@@ -3683,7 +3685,7 @@ Then it is saved and selectable as a theme for any drawing.
 
 Clean-room URS for Microsoft Visio 2016: Custom theme colors. [Migrated 2026-10-26 from diagramcraft-old.veepack, legacy VeeTrace-ID URS-154; migrated as an individual item, not consolidated.]
 
-**Trace:** satisfies FS-020
+**Trace:** satisfies FS-020 · satisfies FS-038
 
 ## Domain DOCUMENTS
 

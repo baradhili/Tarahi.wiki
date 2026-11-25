@@ -7,6 +7,13 @@
 - [Domain SHELL](#domain-shell)
   - [OQ-006 — OQ: Visio-2016 shell, canvas chrome and packaging](#oq-006--oq-visio-2016-shell-canvas-chrome-and-packaging)
   - [OQ-018 — OQ: Shell depth and auxiliary windows (pending delivery)](#oq-018--oq-shell-depth-and-auxiliary-windows-pending-delivery)
+  - [OQ-035 — OQ: Design ribbon — overall layout and behavior (pending delivery)](#oq-035--oq-design-ribbon--overall-layout-and-behavior-pending-delivery)
+  - [OQ-036 — OQ: Design ribbon — Page Setup group (pending delivery)](#oq-036--oq-design-ribbon--page-setup-group-pending-delivery)
+  - [OQ-037 — OQ: Design ribbon — Themes group (pending delivery)](#oq-037--oq-design-ribbon--themes-group-pending-delivery)
+  - [OQ-038 — OQ: Design ribbon — Variants group (pending delivery)](#oq-038--oq-design-ribbon--variants-group-pending-delivery)
+  - [OQ-039 — OQ: Design ribbon — Backgrounds group (pending delivery)](#oq-039--oq-design-ribbon--backgrounds-group-pending-delivery)
+  - [OQ-040 — OQ: Design ribbon — Layout group (pending delivery)](#oq-040--oq-design-ribbon--layout-group-pending-delivery)
+  - [OQ-SHELL-001 — OQ: Design ribbon — overall layout and behavior (pending delivery)](#oq-shell-001--oq-design-ribbon--overall-layout-and-behavior-pending-delivery)
   - [OQ-012 — OQ: Accessibility and OS integration (delivered slice)](#oq-012--oq-accessibility-and-os-integration-delivered-slice)
 - [Domain CANVAS](#domain-canvas)
   - [OQ-015 — OQ: Snap and glue engine (pending delivery)](#oq-015--oq-snap-and-glue-engine-pending-delivery)
@@ -95,6 +102,165 @@ Scenario: qualification of the delivered capability (verifies FS-018)
 ```
 
 **Trace:** verified-by FS-018
+
+### OQ-035 — OQ: Design ribbon — overall layout and behavior (pending delivery)
+
+| Status | Risk | Domain | Category | Tags | Owner |
+| --- | --- | --- | --- | --- | --- |
+| pending | — | SHELL | Application Shell | TAG-IFACE | bret |
+
+### SourceRef
+
+FS-035
+
+### AcceptanceCriteria
+
+```text
+Background:
+  Given the Design ribbon tab capability is implemented per FS-035 (M5 GUI)
+Scenario: qualification of the delivered capability (verifies FS-035)
+  When its acceptance scenarios are executed against the delivered feature
+  Then they pass and the evidence is retained per SNIP-RET-01
+  # Evidence: captured when the feature lands
+```
+
+**Trace:** verified-by FS-035
+
+### OQ-036 — OQ: Design ribbon — Page Setup group (pending delivery)
+
+| Status | Risk | Domain | Category | Tags | Owner |
+| --- | --- | --- | --- | --- | --- |
+| pending | — | SHELL | Application Shell | TAG-IFACE | bret |
+
+### SourceRef
+
+FS-036
+
+### AcceptanceCriteria
+
+```text
+Background:
+  Given the Design ribbon Page Setup group capability is implemented per FS-036 (M5 GUI)
+Scenario: qualification of the delivered capability (verifies FS-036)
+  When its acceptance scenarios are executed against the delivered feature
+  Then they pass and the evidence is retained per SNIP-RET-01
+  # Evidence: captured when the feature lands
+```
+
+**Trace:** verified-by FS-036
+
+### OQ-037 — OQ: Design ribbon — Themes group (pending delivery)
+
+| Status | Risk | Domain | Category | Tags | Owner |
+| --- | --- | --- | --- | --- | --- |
+| pending | — | SHELL | Application Shell | TAG-IFACE | bret |
+
+### SourceRef
+
+FS-037
+
+### AcceptanceCriteria
+
+```text
+Background:
+  Given the Design ribbon Themes group capability is implemented per FS-037 (M5 GUI)
+Scenario: qualification of the delivered capability (verifies FS-037)
+  When its acceptance scenarios are executed against the delivered feature
+  Then they pass and the evidence is retained per SNIP-RET-01
+  # Evidence: captured when the feature lands
+```
+
+**Trace:** verified-by FS-037
+
+### OQ-038 — OQ: Design ribbon — Variants group (pending delivery)
+
+| Status | Risk | Domain | Category | Tags | Owner |
+| --- | --- | --- | --- | --- | --- |
+| pending | — | SHELL | Application Shell | TAG-IFACE | bret |
+
+### SourceRef
+
+FS-038
+
+### AcceptanceCriteria
+
+```text
+Background:
+  Given the Design ribbon Variants group capability is implemented per FS-038 (M5 GUI)
+Scenario: qualification of the delivered capability (verifies FS-038)
+  When its acceptance scenarios are executed against the delivered feature
+  Then they pass and the evidence is retained per SNIP-RET-01
+  # Evidence: captured when the feature lands
+```
+
+**Trace:** verified-by FS-038
+
+### OQ-039 — OQ: Design ribbon — Backgrounds group (pending delivery)
+
+| Status | Risk | Domain | Category | Tags | Owner |
+| --- | --- | --- | --- | --- | --- |
+| pending | — | SHELL | Application Shell | TAG-IFACE | bret |
+
+### SourceRef
+
+FS-039
+
+### AcceptanceCriteria
+
+```text
+Background:
+  Given the Design ribbon Backgrounds group capability is implemented per FS-039 (M5 GUI)
+Scenario: qualification of the delivered capability (verifies FS-039)
+  When its acceptance scenarios are executed against the delivered feature
+  Then they pass and the evidence is retained per SNIP-RET-01
+  # Evidence: captured when the feature lands
+```
+
+**Trace:** verified-by FS-039
+
+### OQ-040 — OQ: Design ribbon — Layout group (pending delivery)
+
+| Status | Risk | Domain | Category | Tags | Owner |
+| --- | --- | --- | --- | --- | --- |
+| pending | — | SHELL | Application Shell | TAG-IFACE | bret |
+
+### SourceRef
+
+FS-040
+
+### AcceptanceCriteria
+
+```text
+Background:
+  Given the Design ribbon Layout group capability is implemented per FS-040 (M5 GUI)
+Scenario: qualification of the delivered capability (verifies FS-040)
+  When its acceptance scenarios are executed against the delivered feature
+  Then they pass and the evidence is retained per SNIP-RET-01
+  # Evidence: captured when the feature lands
+```
+
+**Trace:** verified-by FS-040
+
+### OQ-SHELL-001 — OQ: Design ribbon — overall layout and behavior (pending delivery)
+
+| Status | Risk | Domain | Category | Tags | Owner |
+| --- | --- | --- | --- | --- | --- |
+| blocked | — | SHELL | Application Shell | TAG-IFACE | bret |
+
+### SourceRef
+
+FS-035
+
+### AcceptanceCriteria
+
+```text
+Background:
+  Given the Design ribbon tab capability is implemented per FS-035 (M5 GUI)
+Scenario: qualification of the delivered capability (verifies FS-035)
+  When its acceptance scenarios are executed against the delivered feature
+  Then they pass and the evidence is retained per SNIP-RET-01
+  # Evidence: captured when the feature lands
+```
 
 ### OQ-012 — OQ: Accessibility and OS integration (delivered slice)
 

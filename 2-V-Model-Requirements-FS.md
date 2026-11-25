@@ -7,6 +7,12 @@
 - [Domain SHELL](#domain-shell)
   - [FS-006 — FS: Visio-2016 shell, canvas chrome and packaging](#fs-006--fs-visio-2016-shell-canvas-chrome-and-packaging)
   - [FS-018 — FS: Shell depth and auxiliary windows](#fs-018--fs-shell-depth-and-auxiliary-windows)
+  - [FS-035 — FS: Design ribbon — overall layout and behavior](#fs-035--fs-design-ribbon--overall-layout-and-behavior)
+  - [FS-036 — FS: Design ribbon — Page Setup group](#fs-036--fs-design-ribbon--page-setup-group)
+  - [FS-037 — FS: Design ribbon — Themes group](#fs-037--fs-design-ribbon--themes-group)
+  - [FS-038 — FS: Design ribbon — Variants group](#fs-038--fs-design-ribbon--variants-group)
+  - [FS-039 — FS: Design ribbon — Backgrounds group](#fs-039--fs-design-ribbon--backgrounds-group)
+  - [FS-040 — FS: Design ribbon — Layout group](#fs-040--fs-design-ribbon--layout-group)
   - [FS-012 — FS: Accessibility and OS integration (delivered slice)](#fs-012--fs-accessibility-and-os-integration-delivered-slice)
 - [Domain CANVAS](#domain-canvas)
   - [FS-015 — FS: Snap and glue engine](#fs-015--fs-snap-and-glue-engine)
@@ -86,6 +92,102 @@ REQUIRED (not delivered): Tell Me command search (box painted, non-functional), 
 Required (undelivered) functional specification: Shell depth and auxiliary windows (M5 GUI). Covers URS-1034, URS-1043, URS-1040, URS-1041, URS-1044, URS-1045, URS-1061, URS-1096, URS-1097, URS-1065, URS-1051, URS-1124, URS-1136, URS-1048, URS-1084, URS-1214.
 
 **Trace:** verified-by OQ-018 · satisfies URS-1124 · satisfies URS-1051 · satisfies URS-1096 · satisfies URS-1214 · satisfies URS-1136 · satisfies URS-1043 · satisfies URS-1065 · satisfies URS-1034 · satisfies URS-1041 · satisfies URS-1044 · satisfies URS-1045 · satisfies URS-1097 · satisfies URS-1084 · satisfies URS-1040 · satisfies URS-1048 · satisfies URS-1061
+
+### FS-035 — FS: Design ribbon — overall layout and behavior
+
+| Status | Risk | Domain | Category | Tags | Owner |
+| --- | --- | --- | --- | --- | --- |
+| draft | medium | SHELL | Application Shell | TAG-IFACE | bret |
+
+### Statement
+
+The application shall provide a Design ribbon tab that replicates the Visio 2021 Design tab surface, containing the standard group layout from left to right (Page Setup, Themes, Variants, Backgrounds, Layout), a contextual dialog launcher for page setup, and a vertical collapse/expand chevron, behaving as a native ribbon tab within the Tarahi shell.
+
+### Description
+
+As-built functional specification for the overall Design ribbon tab. This tab controls page formatting, visual themes, and diagram layout routing. It is accessed by clicking the "Design" tab in the main ribbon bar. **Ribbon Geometry & Composition** - Tab Position: Situated between the "Insert" and "Data" tabs (or as dictated by the active Tarahi ribbon layout). - Ribbon Height: Standard ribbon height (approx. 115 pixels at 100% scaling) with two distinct rows: the top row containing large icon buttons and the bottom row containing labels and smaller controls. - Group Order (left to right): Page Setup, Themes, Variants, Backgrounds, Layout. - Group Separators: Thin vertical lines separate each group. Group names ("Page Setup", "Themes", "Variants", "Backgrounds", "Layout") are centred at the bottom of the ribbon beneath their respective controls. - Collapse Chevron: A small upward-pointing chevron ^ is located at the bottom-right corner of the ribbon, collapsing the ribbon to a single row of tab names when clicked.
+
+**Trace:** references FS-037 · references FS-036 · references FS-040 · satisfies URS-1039 · verified-by OQ-035 · references FS-039 · references FS-038
+
+### FS-036 — FS: Design ribbon — Page Setup group
+
+| Status | Risk | Domain | Category | Tags | Owner |
+| --- | --- | --- | --- | --- | --- |
+| draft | medium | SHELL | Application Shell | TAG-IFACE | bret |
+
+### Statement
+
+The Page Setup group shall provide quick-access controls for changing page orientation, selecting predefined or custom page sizes, toggling auto-size behaviour, and launching the Page Setup dialog, matching the Visio 2021 visual geometry.
+
+### Description
+
+Like-for-like and behavioural specification for the Page Setup ribbon group. **Composition & Layout** - Orientation (Split Button): - Large icon showing a document with a curved arrow. - Label: "Orientation" with a dropdown chevron. - Dropdown menu: Vertical list containing "Portrait" (icon: tall document) and "Landscape" (icon: wide document). The active orientation is highlighted with a light blue background and a blue border. - Size (Split Button): - Large icon showing a document with a dimension bracket. - Label: "Size" with a dropdown chevron. - Dropdown menu: A scrollable vertical list grouped by paper sizes. Each entry shows the size name (e.g., "Letter", "A4") in bold and the dimensions beneath it (e.g., "21 cm x 29.7 cm"). - Bottom of menu: A separator, followed by "Fit to Drawing" and "More Page Sizes...". - Auto Size (Toggle Button): - Large icon showing a document with an expanding arrow. - Label: "Auto Size" (wraps to two lines). - Toggles the page to expand as needed. - Dialog Launcher: - A small square with an arrow pointing to the bottom-right, located at the bottom-right corner of the group. Clicking it opens the Page Setup dialog (see FS-019 and FS-020).
+
+**Trace:** references FS-035 · satisfies URS-1122 · verified-by OQ-036
+
+### FS-037 — FS: Design ribbon — Themes group
+
+| Status | Risk | Domain | Category | Tags | Owner |
+| --- | --- | --- | --- | --- | --- |
+| draft | medium | SHELL | Application Shell | TAG-IFACE | bret |
+
+### Statement
+
+The Themes group shall provide a horizontally scrolling gallery of built-in themes categorized by style (Professional, Modern, Trendy, Hand Drawn), a checkbox to apply the selected theme only to new shapes, and full hover/click preview behaviour.
+
+### Description
+
+Like-for-like and behavioural specification for the Themes ribbon group. **Composition & Layout** - Themes Gallery: - Occupies the largest horizontal space in the ribbon. - Displays large thumbnail icons representing a theme (two overlapping shapes with an "Aa" text sample). - Up/down scroll arrows on the right edge allow scrolling through the horizontal list. - Dropdown expansion: Clicking the gallery's bottom-right downward arrow expands a large flyout menu. The flyout is vertically scrolling and separated into sections: "Professional", "Modern", "Trendy", "Hand Drawn". - Each section displays a grid of theme thumbnails. Hovering over a thumbnail applies a live preview; clicking commits the selection. - Apply Theme to New Shapes Checkbox: - Located at the bottom of the Themes flyout menu (and applies immediately to the ribbon gallery). - When checked, changes to the theme will only affect newly dropped shapes, leaving existing shapes unchanged.
+
+**Trace:** references FS-035 · satisfies URS-1010 · satisfies URS-1130 · verified-by OQ-037
+
+### FS-038 — FS: Design ribbon — Variants group
+
+| Status | Risk | Domain | Category | Tags | Owner |
+| --- | --- | --- | --- | --- | --- |
+| draft | medium | SHELL | Application Shell | TAG-IFACE | bret |
+
+### Statement
+
+The Variants group shall provide a split-button control that opens a mega-menu flyout, allowing users to select sub-variants of the active theme across four categories: Colors, Effects, Connectors, and Embellishment.
+
+### Description
+
+Like-for-like and behavioural specification for the Variants ribbon group. **Composition & Layout** - Variants Button: - Large icon showing overlapping colored shapes (pink, blue, green). - Label: "Variants" with a dropdown chevron. - Flyout Menu: A complex two-pane flyout. The left pane is a vertical list of categories; the right pane is a grid of visual variants. - Flyout Left Pane (Categories): - Colors: Displays a grid of color palettes (Office, Linear, Zephyr, Integral, etc.) in the right pane. - Effects: Displays a grid of shape effects (Simple, Whip, Daybreak, etc.) in the right pane. - Connectors: Displays a grid of connector styles (straight, curved, arrows) in the right pane. - Embellishment: Displays an empty or minimal variant grid. - Each category has a right-facing chevron > indicating the active state. - Flyout Right Pane (Variant Grid): - Displays the available variants for the selected category. Each item shows a visual preview and a label. - Bottom of right pane: A "Create New Theme Colors..." link (when Colors is selected).
+
+**Trace:** verified-by OQ-038 · references FS-035 · satisfies URS-1154 · satisfies URS-1010 · satisfies URS-1142
+
+### FS-039 — FS: Design ribbon — Backgrounds group
+
+| Status | Risk | Domain | Category | Tags | Owner |
+| --- | --- | --- | --- | --- | --- |
+| draft | medium | SHELL | Application Shell | TAG-IFACE | bret |
+
+### Statement
+
+The Backgrounds group shall provide two gallery dropdowns: one for applying visual backgrounds to the current page, and one for applying page borders and titles, mirroring the Visio 2021 split-button galleries.
+
+### Description
+
+Like-for-like and behavioural specification for the Backgrounds ribbon group. **Composition & Layout** - Backgrounds (Split Button): - Large icon showing a page with a dotted grid pattern. - Label: "Backgrounds" with a dropdown chevron. - Dropdown menu: A vertically scrolling gallery. - The top section displays "No Background" with a plain white thumbnail. - The lower section is labelled "Backgrounds" and contains a two-column grid of thumbnail previews (e.g., solid blue, gradients, world map). - Bottom of menu: A "Background Color" option with a right-facing arrow. - Borders & Titles (Split Button): - Large icon showing a page with a border and a small title block. - Label: "Borders & Titles" with a dropdown chevron. - Dropdown menu: A vertically scrolling gallery. - The top section displays "No Border and Title" with a plain white thumbnail. - The lower section is labelled "Borders and Titles" and contains a two-column grid of thumbnail previews showing different border/title arrangements (title blocks, page numbers, date placement). - Dialog Launcher: - Located at the bottom-right of the group. Opens the background configuration dialog.
+
+**Trace:** verified-by OQ-039 · references FS-035 · satisfies URS-1158
+
+### FS-040 — FS: Design ribbon — Layout group
+
+| Status | Risk | Domain | Category | Tags | Owner |
+| --- | --- | --- | --- | --- | --- |
+| draft | medium | SHELL | Application Shell | TAG-IFACE | bret |
+
+### Statement
+
+The Layout group shall provide controls for automatically re-laying out diagram pages and configuring connector routing, containing the Re-Layout Page dropdown and the Connectors dropdown with a line-jump toggle.
+
+### Description
+
+Like-for-like and behavioural specification for the Layout ribbon group. **Composition & Layout** - Re-Layout Page (Split Button): - Large icon showing connected squares with a curved arrow pointing down. - Label: "Re-Layout Page" (wraps to two lines) with a dropdown chevron. - Dropdown menu: A visually rich, vertically scrolling menu categorized into layout types: Flowchart (4 directional icons), Hierarchy (4 directional icons), Compact Tree (4 directional icons), Radial (1 icon), Circular (1 icon). - Bottom of menu: "More Layout Options..." link. - Each icon visually depicts how shapes will be connected and aligned. - Connectors (Split Button): - Large icon showing connected squares with orthogonal lines. - Label: "Connectors" with a dropdown chevron. - Dropdown menu: A simple vertical list. - "Right Angle" (with an icon of an orthogonal line). - "Straight Lines" (with an icon of a straight line). - "Curved Lines" (with an icon of a curved line). - A separator line. - "Show Line Jumps" (with a checkmark indicating toggle status). - Dialog Launcher: - Located at the bottom-right of the group. Clicking it opens the Page Setup dialog focused on the Layout and Routing tab (see FS-019).
+
+**Trace:** verified-by OQ-040 · references FS-035 · satisfies URS-1006 · satisfies URS-1227 · satisfies URS-1126
 
 ### FS-012 — FS: Accessibility and OS integration (delivered slice)
 
